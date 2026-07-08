@@ -48,7 +48,7 @@ function Products() {
         style={{
           width: videoWidth,
           height: videoHeight,
-          left: "50%",
+          left: "35%",
           transform: "translateX(-50%)"
         }}
         animate={{ y: index * rowHeight + (rowHeight - videoHeight) / 2 }}
